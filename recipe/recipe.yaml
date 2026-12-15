@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.3.0"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tiny-osm/tiny_osm-${{ version }}.tar.gz
-  sha256: 98be97cef1723f56cbad30d7ab172acef0462a300968e7d701b4219e9280c7d7
+  sha256: 12dc753966279ae9e73579e442a4dc486398484b990c711fa25a5f1910fd57b2
 
 build:
   number: 0
